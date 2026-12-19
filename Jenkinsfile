@@ -1,4 +1,4 @@
-def opensearch_version = '2.19.8'
+def opensearch_version = '2.19.9'
 
 pipeline {
   agent any
